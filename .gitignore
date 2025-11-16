@@ -1,0 +1,23 @@
+# Neovim
+*.swp
+*.swo
+*~
+
+# Lua
+luac.out
+
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+
+# Testing
+.tests/
+
+# Documentation build artifacts
+doc/tags
+
+# Plugin manager artifacts
+lazy-lock.json
